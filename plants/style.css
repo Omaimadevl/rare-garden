@@ -1,0 +1,308 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body {
+   background: #030805;
+   color: white;
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+   text-decoration: none;
+   color: white;
+}
+
+ul {
+   list-style: none;
+}
+
+/* Navbar*/
+
+header {
+   border-bottom: 1px solid #1a3d1a;
+   padding: 20px 80px;
+}
+
+.navbar ul {
+   display: flex;
+   justify-content: center;
+   gap: 40px;
+}
+
+.navbar a:hover {
+   color: #79d65c;
+}
+
+/*hero*/
+
+.section-hero{
+    background-color: #000;
+    position: relative;
+}
+
+.section-hero::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 55%;
+    height: 100%;
+
+    background: url("Monstera.jpg") center/cover no-repeat;
+
+    opacity: .35;
+
+    mask-image: linear-gradient(
+      to left,
+      black 50%,
+      transparent 100%
+    );
+}
+
+
+.section-hero{
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center; /* توسيط عمودي */
+
+    padding-left: 80px;
+}
+
+.hero-text{
+    max-width: 550px;
+}
+
+.hero-text h4{
+    color: #79d65c;
+    font-size: 18px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.hero-text h1{
+    font-size: 90px;
+    line-height: 1;
+    color: white;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.hero-text p{
+    font-size: 24px;
+    color: #cfcfcf;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    max-width: 450px;
+}
+
+.button{
+    padding: 15px 35px;
+    border-radius: 10px;
+    border: none;
+    background-color: #79d65c;
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+    margin-right: 15px;
+}
+
+
+/*buttons*/
+
+.button {
+   padding: 15px 30px;
+   margin-right: 15px;
+   border-radius: 10px;
+   border: 1px solid #79d65c;
+   background: #79d65c;
+   color: black;
+   cursor: pointer;
+   font-weight: bold;
+}
+
+.button:hover {
+   background: transparent;
+   color: white;
+}
+
+/*section*/
+
+.section-header{
+    color: #79d65c;
+    font-size: 24px;
+    text-align: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.section-header::before,
+.section-header::after{
+    content: "";
+    width: 80px;
+    height: 2px;
+    background-color: #79d65c;
+}
+
+.section-about, .section-categories, .featured-plants, .contact {
+   padding: 80px;
+}
+
+.section-header,  .featured-plants h2, .section-categories h2,.contact h2{
+   text-align: center;
+   color: #79d65c;
+   margin-bottom: 50px;
+}
+
+/* About */
+
+.about-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:300px;
+    padding:30px;
+    text-align:center;
+    border:1px solid #234623;
+    border-radius:20px;
+    background:#08100b;
+}
+
+.card img{
+    border-radius:50%;
+    margin-bottom:20px;
+}
+
+.card h2{
+    color:#79d65c;
+    margin-bottom:15px;
+}
+
+.card p{
+    line-height:1.8;
+}
+
+/* Categories */
+
+.categories ul{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.categories li{
+    border:1px solid #79d65c;
+    padding:12px 25px;
+    border-radius:25px;
+}
+
+/* Plants */
+
+.plants-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.plants-card{
+    width:320px;
+    border:1px solid #234623;
+    border-radius:15px;
+    overflow:hidden;
+    background:#08100b;
+}
+
+.plants-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.plants-card h3{
+    color:#79d65c;
+    padding:15px;
+}
+
+.plants-card p{
+    padding:0 15px 20px;
+    line-height:1.6;
+}
+
+/* Contact */
+
+.contact{
+    text-align:center;
+}
+
+.send form{
+    max-width:600px;
+    margin:auto;
+}
+
+.send input,
+.send textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #2a4f2a;
+    background:#08100b;
+    color:white;
+    border-radius:8px;
+}
+
+.send textarea{
+    height:120px;
+}
+
+.send input[type="submit"]{
+    background:#79d65c;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* Footer */
+
+footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 80px;
+    border-top:1px solid #1a3d1a;
+}
+
+.footer-logo{
+    color:#79d65c;
+}
+
+.footer-link{
+    display:flex;
+    gap:20px;
+}
+
+.top-btn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:50px;
+    height:50px;
+    background:#79d65c;
+    color:black;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+}
